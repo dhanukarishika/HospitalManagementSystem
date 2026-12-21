@@ -39,6 +39,9 @@ public class Patient {
     @Column(length = 500)
     private String address;
 
+    @Column(length = 200)
+    private String disease;
+
     @Column(length = 15)
     private String emergencyContact;
 
